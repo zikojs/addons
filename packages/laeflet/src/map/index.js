@@ -1,5 +1,4 @@
-import { UIElement } from "ziko/dom";
-import { call_with_optional_props } from "ziko/dom/internal-utils";
+import { UIElement, callWithOptionalProps } from "ziko/dom";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 
@@ -98,4 +97,4 @@ export class UILeafletMap extends UIElement {
   }
 }
 
-export const LeafletMap = call_with_optional_props(UILeafletMap);
+export const LeafletMap = callWithOptionalProps(UILeafletMap);

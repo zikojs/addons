@@ -1,5 +1,4 @@
-import { UIElement } from "ziko/dom";
-import { call_with_optional_props } from "ziko/dom/internal-utils";
+import { UIElement, callWithOptionalProps } from "ziko/dom";
 import MindElixir from "mind-elixir";
 import { UIMindNode } from "./node.js";
 import { dataToMindNodes } from "./node.js";
@@ -104,4 +103,4 @@ export class UIMindMap extends UIElement {
   }
 }
 
-export const MindMap = call_with_optional_props(UIMindMap);
+export const MindMap = callWithOptionalProps(UIMindMap);

@@ -1,5 +1,4 @@
-import { UIElement } from 'ziko/dom'
-import { call_with_optional_props } from 'ziko/dom/internal-utils'
+import { UIElement, callWithOptionalProps } from 'ziko/dom'
 
 import mermaid from 'mermaid'
 import YAML from 'yaml'
@@ -71,4 +70,4 @@ export class UIMermaid extends UIElement {
   }
 }
 
-export const Mermaid = call_with_optional_props(UIMermaid)
+export const Mermaid = callWithOptionalProps(UIMermaid)

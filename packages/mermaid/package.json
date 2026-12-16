@@ -1,6 +1,6 @@
 {
   "name": "@zikojs/mermaid",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Mermaid adapter for zikojs",
   "type": "module",
   "publishConfig": {

@@ -227,8 +227,8 @@ catalogs:
       specifier: latest
       version: 1.15.2
     ziko:
-      specifier: latest
-      version: 2.0.0-beta.16.0
+      specifier: 2.0.0-rc.12
+      version: 2.0.0-rc.12
 
 importers:
 
@@ -253,8 +253,8 @@ importers:
         specifier: 'catalog:'
         version: 8.3.2(terser@5.51.2)(yaml@2.9.1)
       ziko:
-        specifier: 2.0.0-beta.15.1
-        version: 2.0.0-beta.15.1
+        specifier: 2.0.0-rc.16
+        version: 2.0.0-rc.16
 
   demo:
     dependencies:
@@ -281,7 +281,7 @@ importers:
         version: link:../packages/p5
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       vite:
         specifier: 'catalog:'
@@ -294,7 +294,7 @@ importers:
         version: 2.0.2
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -322,7 +322,7 @@ importers:
         version: 1.15.2
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -347,7 +347,7 @@ importers:
         version: 13.4.6
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -375,7 +375,7 @@ importers:
         version: 1.15.2
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -403,7 +403,7 @@ importers:
         version: 1.15.2
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -431,7 +431,7 @@ importers:
         version: 1.15.2
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -456,7 +456,7 @@ importers:
         version: 1.49.0
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -487,7 +487,7 @@ importers:
         version: 1.15.2
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -518,7 +518,7 @@ importers:
         version: 1.15.2
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -546,7 +546,7 @@ importers:
         version: 1.15.2
       ziko:
         specifier: 'catalog:'
-        version: 2.0.0-beta.16.0
+        version: 2.0.0-rc.12
     devDependencies:
       '@rollup/plugin-commonjs':
         specifier: 'catalog:'
@@ -1683,11 +1683,11 @@ packages:
     resolution: {integrity: sha512-rKPNlAQRHE12dAsWhIo4vGcmRGhra4Qp5ZnX9Gkp0Vcj2nHkbOFx1obFtrZbEtNfIjBpe0SLMvCAISqJq++2Cw==}
     hasBin: true
 
-  ziko@2.0.0-beta.15.1:
-    resolution: {integrity: sha512-WYdyQht2yusky497Rrmgike+lNuCpRQzdoGu+mccVZ0iQRhX2boZkHSM3PbcH7l3PSeIm5LelQqlkhZMgL7eCw==}
+  ziko@2.0.0-rc.12:
+    resolution: {integrity: sha512-gFM+Mfj7VM/eCDl2oM+4pzVbs0p73FypZ5ihXmSP7ULjWqwHX9EvJQ4zfUB6pW6EDP3qLbMPUGGoo7egw8ew/w==}
 
-  ziko@2.0.0-beta.16.0:
-    resolution: {integrity: sha512-KDNtB1olrlP4cZsoTmB3A+Ain3ahHWZw3cmjTPBE0KwXGIV/ZUXYJKMAb4/hxg/omNnIWJrh3ZvxTI2Z9UBKnA==}
+  ziko@2.0.0-rc.16:
+    resolution: {integrity: sha512-856W3Yb8YFSNtQ7Poa9s7xMPx9+9mHvRXWHXm0OmmW8fo/wdz1/XNxPZ6RbRncHJAkZZeqqE+RQtEhGYCF5Z2g==}
 
   zod@4.6.5:
     resolution: {integrity: sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==}
@@ -2056,7 +2056,7 @@ snapshots:
   '@zikojs/lucide@1.1.0':
     dependencies:
       lucide: 1.49.0
-      ziko: 2.0.0-beta.16.0
+      ziko: 2.0.0-rc.16
 
   acorn-walk@8.3.5:
     dependencies:
@@ -2690,7 +2690,7 @@ snapshots:
   zextra@1.15.2:
     dependencies:
       '@zikojs/lucide': 1.1.0
-      ziko: 2.0.0-beta.16.0
+      ziko: 2.0.0-rc.12
       ziko-lucide: 1.0.2
 
   ziko-lucide@1.0.2:
@@ -2701,8 +2701,8 @@ snapshots:
 
   ziko@1.10.0: {}
 
-  ziko@2.0.0-beta.15.1: {}
+  ziko@2.0.0-rc.12: {}
 
-  ziko@2.0.0-beta.16.0: {}
+  ziko@2.0.0-rc.16: {}
 
   zod@4.6.5: {}

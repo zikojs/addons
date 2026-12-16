@@ -1,5 +1,4 @@
-import { UIElement } from "ziko/dom";
-import { call_with_optional_props } from "ziko/dom/internal-utils";
+import { UIElement, callWithOptionalProps } from "ziko/dom";
 import confetti from "canvas-confetti";
 
 export class ConfettiEffect {
@@ -161,4 +160,4 @@ export class UIConfettiCanvas extends UIElement {
   }
 }
 
-export const Confetti = call_with_optional_props(UIConfettiCanvas);
+export const Confetti = callWithOptionalProps(UIConfettiCanvas);
